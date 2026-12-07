@@ -1,1 +1,1 @@
-Online book reservation service (Variant 9)
+Max active reservations: 5 books
