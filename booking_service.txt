@@ -1,1 +1,1 @@
-Max active reservations: 3 books
+Max active reservations: 3 books (Approved by TZ)
